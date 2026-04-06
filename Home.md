@@ -25,7 +25,7 @@ This project is an interactive **Amazon Sales Dashboard** built using Power BI. 
 
 ---
 
-## 🔹** Key Features**
+## 🔹Key Features
 
 * 📈 Sales & Profit Analysis
 * 🌍 Region-wise Performance
@@ -35,7 +35,7 @@ This project is an interactive **Amazon Sales Dashboard** built using Power BI. 
 
 ---
 
-## 🔹** Data Cleaning (Power Query)**
+## 🔹Data Cleaning (Power Query)
 
 * Removed null and error values
 * Handled missing data
@@ -44,7 +44,7 @@ This project is an interactive **Amazon Sales Dashboard** built using Power BI. 
 
 ---
 
-## 🔹 **DAX Concepts Used**
+## 🔹DAX Concepts Used
 
 * Measures (SUM, COUNT, AVERAGE)
 * Calculated Columns
@@ -53,14 +53,14 @@ This project is an interactive **Amazon Sales Dashboard** built using Power BI. 
 
 ---
 
-## 🔹 **Dashboard Preview**
+## 🔹 Dashboard Preview
 
 (Add your dashboard screenshot here)
 <img width="1501" height="854" alt="Screenshot 2026-03-30 000006" src="https://github.com/user-attachments/assets/c00c90d0-feb5-4aee-b2f5-3017d13c52ae" />
 <img width="1501" height="836" alt="Screenshot 2026-03-30 000044" src="https://github.com/user-attachments/assets/3c208160-7135-41e5-a902-a32a59954dfe" />
 <img width="1483" height="858" alt="Screenshot 2026-03-29 235912" src="https://github.com/user-attachments/assets/6e2df3f5-1753-44fd-a5e5-62e09e912515" />
 
-## 🔹 **Insights**
+## 🔹 Insights
 
 🔹 Insights
 Technology is the top-performing category with the highest sales and profit.
